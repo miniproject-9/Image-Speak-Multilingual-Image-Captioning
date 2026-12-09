@@ -57,7 +57,7 @@ The proposed architecture combines:
 
 The original project presentation is available here:
 
-[Image Speak Project Presentation](Image_Speak_Project_Presentation.pdf)
+[Image Speak Project Presentation]([Image_Speak_Project_Presentation.pdf](https://github.com/miniproject-9/Image-Speak-Multilingual-Image-Captioning/tree/main))
 
 ## Team Members
 
